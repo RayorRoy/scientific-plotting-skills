@@ -2,7 +2,7 @@
 name: personal-scientific-plotting
 description: Create or revise Python scientific figures using the user's basic or PRL-inspired style, enforcing 600 DPI white-background PNG, Adobe Illustrator-editable SVG, reproducible Python source (.py), and automated export quality checks across Antigravity, Claude Code, and Codex.
 metadata:
-  version: "1.1.0"
+  version: "1.1.3"
 ---
 
 # Personal Scientific Plotting
@@ -85,8 +85,16 @@ Add this skill's `scripts/` directory to Python's import path. Apply `style_cont
 
 Draw at final physical size. Do not combine constrained layout with tight layout/tight cropping, or re-enable automatic layout on the fixed `main_side`/`mixed` presets. Inspect the exported PNG/PDF preview, physical dimensions, raster DPI, fonts, legends, panel IDs and colorbars. Bounds checks do not establish absence of every overlap, accessibility, publisher acceptance or physical model validity. Check current official venue rules only when compliance with a particular venue is requested.
 
+
+## Compact 3D fields and display refinement
+
+For physical axes around 3D cut fields, read [3D frame, tick alignment and smoothing](references/spatial-publication-refinements.md). Use actual projected geometry; optionally open the front upper corner, place z labels on the left, use sparse inward ticks, align numeric labels along the outer normal, and keep x/y titles parallel to their axes. Shared titles require matching quantities and units. Preserve the standard font hierarchy. These are selectable personal preferences, not universal PRL requirements.
+
+Separate display smoothing from rendering antialiasing. Keep source data and original normalizers, quantify changes, record interpolation and actual DPI, and retain vector text/axes. Continuous sequential palette selection and endpoint-only colorbar labels do not change the recorded physical mapping.
+
 ## Extend and migrate
 
 Read [template library](references/template-library.md) for screenshot/PDF extraction or composing profiles. Profiles change appearance, not scientific transformations. Distinguish observed pixels, estimates, assumptions and confirmed personal choices. New variants start as drafts and retain source evidence; keep existing versions used by figures. Research reference images may stay local while their hashes/observations accompany the public profile.
 
 Read [portability](references/portability.md) for cross-machine setup. The default profiles require `Times New Roman`; missing fonts fail explicitly unless another font is explicitly selected in a separate profile. Do not automatically upload research data or publish figures merely because the skill is invoked.
+
