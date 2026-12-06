@@ -1,6 +1,6 @@
 {
   "name": "personal-scientific-plotting",
-  "version": "1.1.0",
+  "version": "1.1.3",
   "agents": [
     "antigravity",
     "claude-code",
@@ -11,8 +11,8 @@
     "prl-inspired-v1"
   ],
   "files": {
-    "README.md": "c611a4518e1e01100d71d51f01e2950cc232c957e8902ee402d9cbde3f8c0fac",
-    "SKILL.md": "c30b3cf11ae2a941c0754f7960b04699f2745a6164f92c183428a3ec005e33bc",
+    "README.md": "2bfbfe461ec331543ec9a91aff9f46e0bf06a96924891ac35ee11dc6a225e6e0",
+    "SKILL.md": "1eb141e91e5df137213fa52e9b832c5ffe239ae25ad83f3d3894e519759fc9fc",
     "assets/builtin_colormaps.json": "a192f53e2f1b829d16bd65c7148f88d7592fb67c7faaf07a4d401074282ecb6e",
     "assets/previews/basic.png": "176917d4d12726bb2ab24a5eab7429103458453c3858c844bc8c793100431994",
     "assets/previews/prl.png": "bf858bf4c1a0a52f0f2b5189a8b8726ac7083b639f6ed9630f2379980ca033b3",
@@ -41,7 +41,8 @@
     "tests/test_core.py": "4b0038d0a049a5d53b060da45622929ef30aa13068207619a3189c911cac37b2",
     "tests/test_geometry.py": "93b0851034037546b0472edd8b94e1c986baee05b05633e445b6a422d2cedf88",
     "tests/test_profiles.py": "cdd5c383dc02ce9dc8998c1cf81b1fc3417c80595849ec976ecaafa7201e6107",
-    "tests/test_spatial.py": "5dca1e17abbcf2c78d7e87a40011177ebf8ccacda78f66096f93409a0337f2ee"
+    "tests/test_spatial.py": "5dca1e17abbcf2c78d7e87a40011177ebf8ccacda78f66096f93409a0337f2ee",
+    "references/spatial-publication-refinements.md": "1cce06bdca3287c3606744c62ddacc85bfe0910489b208a2817012fb048aa303"
   },
   "excluded": [
     "development caches",
